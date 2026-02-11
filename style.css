@@ -1,0 +1,1082 @@
+.desktop {
+  position: relative;
+  width: 1400px;
+  height: 5461px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.desktop .footer {
+  position: absolute;
+  left: 208px;
+  bottom: 197px;
+  width: 340px;
+  height: 123px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-color: transparent;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  width: calc(100% + 1072px);
+  height: calc(100% + 258px);
+  top: -56px;
+  left: -217px;
+}
+
+.desktop .img {
+  position: absolute;
+  width: calc(100% - 100px);
+  height: calc(100% - 34px);
+  top: 34px;
+  left: 50px;
+  object-fit: cover;
+}
+
+.desktop .feature-bento {
+  display: flex;
+  flex-wrap: wrap;
+  width: calc(100% - 6px);
+  height: 1101px;
+  align-items: flex-start;
+  gap: 48px 21px;
+  padding: 120px 64px;
+  position: absolute;
+  top: 3004px;
+  left: 3px;
+}
+
+.desktop .card {
+  min-width: 336px;
+  max-width: 388px;
+  flex: 1;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  position: relative;
+}
+
+.desktop .image {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 363px;
+}
+
+.desktop .text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.desktop .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: -0.48px;
+  line-height: 28.8px;
+}
+
+.desktop .div {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  font-family: "Lexend Exa-Medium", Helvetica;
+  font-weight: 500;
+  color: #0000008c;
+  font-size: 18px;
+  text-align: justify;
+  letter-spacing: -0.09px;
+  line-height: 26.1px;
+}
+
+.desktop .card-2 {
+  width: 860px;
+  height: 702px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  position: relative;
+}
+
+.desktop .image-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 536px;
+}
+
+.desktop .card-3 {
+  min-width: 1072px;
+  flex: 1;
+  flex-grow: 1;
+  margin-bottom: -533.00px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  position: relative;
+}
+
+.desktop .image-3 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 531px;
+}
+
+.desktop .text-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 0px 320px 0px 0px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.desktop .p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1269px;
+  margin-right: -323.00px;
+  font-family: "Lexend Exa-Medium", Helvetica;
+  font-weight: 500;
+  color: #0000008c;
+  font-size: 18px;
+  letter-spacing: -0.09px;
+  line-height: 26.1px;
+}
+
+.desktop .ABOUT-US {
+  position: absolute;
+  top: 704px;
+  left: -1px;
+  width: 1398px;
+  height: 887px;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  width: 100%;
+  top: 105px;
+  left: 0;
+  height: 782px;
+  object-fit: cover;
+}
+
+.desktop .marwuy-l-t-ch-c-x-h {
+  position: absolute;
+  top: 147px;
+  right: 167px;
+  width: 517px;
+  font-family: "Lexend Exa-Medium", Helvetica;
+  font-weight: 500;
+  color: #1e1e1e;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .v-i-i-t-c-cung-c-p {
+  position: absolute;
+  top: 539px;
+  left: 171px;
+  width: 430px;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 400;
+  color: #1e1e1e;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .span {
+  font-weight: 700;
+  letter-spacing: -0.05px;
+}
+
+.desktop .text-wrapper-2 {
+  font-family: "Lexend Exa-Medium", Helvetica;
+  font-weight: 500;
+  letter-spacing: -0.05px;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  top: 539px;
+  right: 167px;
+  width: 429px;
+  font-family: "Lexend Exa-Medium", Helvetica;
+  font-weight: 500;
+  color: #1e1e1e;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  top: 0;
+  left: calc(50.00% - 113px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #830505;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: -1.22px;
+  line-height: 96px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  top: 469px;
+  left: 330px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #830505;
+  font-size: 34.6px;
+  text-align: center;
+  letter-spacing: -0.66px;
+  line-height: 51.9px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 469px;
+  right: 338px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #830505;
+  font-size: 34.6px;
+  text-align: center;
+  letter-spacing: -0.66px;
+  line-height: 51.9px;
+  white-space: nowrap;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  top: 128px;
+  left: 192px;
+  width: 454px;
+  height: 254px;
+  object-fit: cover;
+}
+
+.desktop .IMPACT-DASHBOARD {
+  position: absolute;
+  top: 2233px;
+  left: 0;
+  width: 1400px;
+  height: 771px;
+}
+
+.desktop .frame {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  height: 771px;
+  display: flex;
+  background-color: #000000;
+  background-image: url(./img/thi-t-k-ch-a-c-t-n-4-1.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .line {
+  margin-top: 162.0px;
+  margin-left: 421px;
+  width: 560px;
+  height: 1px;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  top: 66px;
+  left: calc(50.00% - 279px);
+  width: 562px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #be0f0f;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: -1.22px;
+  line-height: 96px;
+  white-space: nowrap;
+}
+
+.desktop .t-ng-s-sinh-vi-n {
+  position: absolute;
+  top: 339px;
+  left: calc(50.00% - 530px);
+  width: 430px;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  top: 231px;
+  left: calc(50.00% - 394px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: -0.91px;
+  line-height: 72px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  top: 231px;
+  left: calc(50.00% + 290px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: -0.91px;
+  line-height: 72px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  top: 339px;
+  left: calc(50.00% + 101px);
+  width: 430px;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 493px;
+  left: calc(50.00% - 358px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: -0.91px;
+  line-height: 72px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-12 {
+  position: absolute;
+  top: 601px;
+  left: calc(50.00% - 530px);
+  width: 430px;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-13 {
+  position: absolute;
+  top: 493px;
+  left: calc(50.00% + 276px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: -0.91px;
+  line-height: 72px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  top: 601px;
+  left: calc(50.00% + 100px);
+  width: 430px;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: justify;
+  letter-spacing: -0.30px;
+  line-height: 24px;
+}
+
+.desktop .text-wrapper-15 {
+  position: absolute;
+  top: 293px;
+  left: calc(50.00% - 402px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.46px;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.desktop .CLB-d-n-v-tinh {
+  position: absolute;
+  top: 293px;
+  left: calc(50.00% + 226px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.46px;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.desktop .chuy-n-gia-mentor {
+  position: absolute;
+  top: 552px;
+  left: calc(50.00% - 412px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.46px;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  top: 555px;
+  left: calc(50.00% + 230px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.46px;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.desktop .partners {
+  position: absolute;
+  top: 1542px;
+  left: -2px;
+  width: 1402px;
+  height: 692px;
+  background-image: url(./img/rectangle-7.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .image-4 {
+  position: absolute;
+  top: 466px;
+  left: 982px;
+  width: 120px;
+  height: 120px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-5 {
+  position: absolute;
+  top: 466px;
+  left: 302px;
+  width: 120px;
+  height: 120px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-6 {
+  position: absolute;
+  top: 454px;
+  left: 442px;
+  width: 132px;
+  height: 132px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-7 {
+  position: absolute;
+  top: 454px;
+  left: 820px;
+  width: 132px;
+  height: 132px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-17 {
+  position: absolute;
+  top: 66px;
+  left: calc(50.00% - 242px);
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #be0f0f;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: -1.22px;
+  line-height: 96px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-18 {
+  position: absolute;
+  top: 162px;
+  left: calc(50.00% - 450px);
+  width: 903px;
+  font-family: "Lexend Exa-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: justify;
+  letter-spacing: -0.38px;
+  line-height: 30px;
+}
+
+.desktop .line-2 {
+  position: absolute;
+  top: 242px;
+  left: 422px;
+  width: 560px;
+  height: 1px;
+}
+
+.desktop .image-8 {
+  position: absolute;
+  top: 516px;
+  left: 592px;
+  width: 223px;
+  height: 22px;
+  aspect-ratio: 9.92;
+  object-fit: cover;
+}
+
+.desktop .image-9 {
+  top: 308px;
+  left: 640px;
+  width: 123px;
+  height: 124px;
+  aspect-ratio: 0.99;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .image-10 {
+  top: 284px;
+  left: 988px;
+  width: 169px;
+  height: 169px;
+  aspect-ratio: 1;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .image-11 {
+  position: absolute;
+  top: 306px;
+  left: 830px;
+  width: 126px;
+  height: 126px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-12 {
+  position: absolute;
+  top: 306px;
+  right: 88px;
+  width: 126px;
+  height: 126px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-13 {
+  position: absolute;
+  top: 306px;
+  left: 90px;
+  width: 126px;
+  height: 126px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-14 {
+  position: absolute;
+  top: 284px;
+  left: 248px;
+  width: 169px;
+  height: 169px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .image-15 {
+  position: absolute;
+  top: 306px;
+  left: 448px;
+  width: 126px;
+  height: 126px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.desktop .hero-section {
+  position: absolute;
+  top: 115px;
+  left: 0;
+  width: 1399px;
+  height: 531px;
+  background-image: url(./img/thi-t-k-ch-a-c-t-n-3-1.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .text-wrapper-19 {
+  position: absolute;
+  top: 62px;
+  left: calc(50.00% - 404px);
+  width: 811px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 34.6px;
+  text-align: center;
+  letter-spacing: -0.66px;
+  line-height: 51.9px;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  top: 89px;
+  left: calc(50.00% - 372px);
+  width: 772px;
+  height: 381px;
+}
+
+.desktop .primary-button {
+  display: grid;
+  grid-template-columns: repeat(1, fit-content(100%));
+  grid-template-rows: repeat(1, fit-content(100%));
+  width: 275px;
+  height: 71px;
+  padding: 16.92px 22.56px;
+  position: absolute;
+  top: 388px;
+  left: calc(50.00% - 138px);
+  background-color: #ffffff;
+  border-radius: 16.92px;
+}
+
+.desktop .text-wrapper-20 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-row: 1 / 2;
+  grid-column: 1 / 2;
+  width: 230px;
+  height: 37px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 25.4px;
+  text-align: center;
+  letter-spacing: -0.13px;
+  line-height: 36.8px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-21 {
+  position: absolute;
+  top: 470px;
+  left: calc(50.00% - 346px);
+  font-family: "Lexend Exa-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  text-align: justify;
+  letter-spacing: -0.38px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.desktop .form-in {
+  position: absolute;
+  top: 4622px;
+  left: -4px;
+  width: 1408px;
+  height: 467px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.desktop .group {
+  flex: 1;
+  display: flex;
+  padding: 0 354px;
+  align-items: flex-start;
+  min-width: 100%;
+  background-image: url(./img/rectangle-8.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .embed {
+  width: 700px;
+  height: 467px;
+}
+
+.desktop .text-wrapper-22 {
+  position: absolute;
+  top: 5190px;
+  left: 980px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #830505;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.46px;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.desktop .header {
+  display: flex;
+  width: calc(100% - 58px);
+  height: 115px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 64px;
+  position: absolute;
+  top: 0;
+  left: 29px;
+}
+
+.desktop .rectangle-5 {
+  position: relative;
+  width: 239.46px;
+  height: 86.47px;
+  margin-top: -9.74px;
+  margin-bottom: -9.74px;
+  object-fit: cover;
+}
+
+.desktop .navbar {
+  position: relative;
+  width: 660px;
+  height: 54.81px;
+}
+
+.desktop .text-wrapper-23 {
+  position: absolute;
+  top: calc(50.00% - 14px);
+  left: 4px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Fustat-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 18.7px;
+  letter-spacing: -0.09px;
+  line-height: 27.1px;
+  white-space: nowrap;
+}
+
+.desktop .div-wrapper {
+  display: inline-flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 9.33px;
+  padding: 13.99px 18.66px;
+  position: absolute;
+  top: -1px;
+  right: 1px;
+  background-color: #ac2323;
+  border-radius: 13.99px;
+}
+
+.desktop .text-wrapper-24 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1.26px;
+  font-family: "Fustat-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 18.7px;
+  text-align: center;
+  letter-spacing: -0.09px;
+  line-height: 27.1px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-25 {
+  left: 122px;
+  position: absolute;
+  top: calc(50.00% - 14px);
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Fustat-Bold", Helvetica;
+  font-weight: 700;
+  color: #1e1e1e;
+  font-size: 18.7px;
+  letter-spacing: -0.21px;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-26 {
+  left: 279px;
+  position: absolute;
+  top: calc(50.00% - 14px);
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Fustat-Bold", Helvetica;
+  font-weight: 700;
+  color: #1e1e1e;
+  font-size: 18.7px;
+  letter-spacing: -0.21px;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-27 {
+  left: 379px;
+  position: absolute;
+  top: calc(50.00% - 14px);
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Fustat-Bold", Helvetica;
+  font-weight: 700;
+  color: #1e1e1e;
+  font-size: 18.7px;
+  letter-spacing: -0.21px;
+  line-height: 28.0px;
+  white-space: nowrap;
+}
+
+.desktop .t-ch-c-x-h-i-c-ng {
+  position: absolute;
+  left: 170px;
+  bottom: 145px;
+  width: 409px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lexend Exa-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #bc1919;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: -0.24px;
+  line-height: 14.4px;
+}
+
+.desktop .rectangle-6 {
+  position: absolute;
+  left: 1062px;
+  bottom: 142px;
+  width: 43px;
+  height: 43px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  left: 1129px;
+  bottom: 142px;
+  width: 43px;
+  height: 43px;
+}
+
+.desktop .rectangle-8 {
+  position: absolute;
+  left: 995px;
+  bottom: 142px;
+  width: 43px;
+  height: 43px;
+  object-fit: cover;
+}
+
+.desktop .email-partners {
+  position: absolute;
+  left: 980px;
+  bottom: 221px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 400;
+  color: #bc1919;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: -0.24px;
+  line-height: 14.4px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-28 {
+  font-weight: 700;
+  letter-spacing: -0.03px;
+}
+
+.desktop .text-wrapper-29 {
+  font-family: "Lexend Exa-Regular", Helvetica;
+  letter-spacing: -0.03px;
+}
+
+.desktop .text-wrapper-30 {
+  font-family: "Lexend Exa-SemiBold", Helvetica;
+  font-weight: 600;
+  letter-spacing: -0.03px;
+}
+
+.desktop .hotline-xxx {
+  position: absolute;
+  left: 980px;
+  bottom: 204px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 400;
+  color: #bc1919;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: -0.24px;
+  line-height: 14.4px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-31 {
+  position: absolute;
+  left: 710px;
+  bottom: 235px;
+  font-family: "Anton-Regular", Helvetica;
+  font-weight: 400;
+  color: #830505;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: -0.46px;
+  line-height: 36px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-32 {
+  position: absolute;
+  left: 710px;
+  bottom: 221px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 700;
+  color: #bc1919;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: -0.24px;
+  line-height: 14.4px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-33 {
+  position: absolute;
+  left: 710px;
+  bottom: 204px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lexend Exa-Bold", Helvetica;
+  font-weight: 700;
+  color: #bc1919;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: -0.24px;
+  line-height: 14.4px;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-34 {
+  position: absolute;
+  left: calc(50.00% - 268px);
+  bottom: 11px;
+  height: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Lexend Exa-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: -0.32px;
+  line-height: 19.2px;
+  white-space: nowrap;
+}
